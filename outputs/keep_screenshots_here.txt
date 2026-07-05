@@ -1,0 +1,18 @@
+Place IU portfolio screenshots in this folder after running the SQL scripts.
+
+Recommended screenshot names:
+01_database_created.png
+02_tables_visible.png
+03_row_count_validation.png
+04_create_table_example.png
+05_insert_execution.png
+06_booking_test_query.png
+07_platform_commission_query.png
+08_host_earnings_view.png
+09_available_listings_query.png
+10_database_size.png
+11_views_and_procedures.png
+12_ternary_relationship_queries.png
+13_foreign_key_index_evidence.png
+14_innodb_table_comments.png
+15_check_unique_constraints.png
